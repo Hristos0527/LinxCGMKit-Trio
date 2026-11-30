@@ -35,7 +35,7 @@ npm run deploy
 | Board card opens exact claim (2026-08-18) | `git revert <merge-sha>` → Pages + `npm run smoke && npm run deploy` in garancia worker |
 | listClaimed KV pagination (2026-11-06) | `git revert <merge-sha>` → `deploy-workers.yml` `worker: glux-garancia` (ref `master`), or `cd integrations/glux-ai-brain/branches/glux-garancia/worker && npm run deploy` |
 | CLAIMINDEX admin KV 429 fix (2026-11-09) | `git revert <merge-sha>` → `deploy-workers.yml` `worker: glux-garancia` (ref `master`). Optional: delete KV keys `CLAIMINDEX` + `CLAIMINDEXBUILD` if a partial rebuild is stuck. |
-| Wolt vásárlási csatorna (2026-11-30) | `git revert <merge-sha>` → `deploy-workers.yml` `worker: glux-garancia` (ref `master`). A bolt a `/index.html?embed=1` átirányítást követi, témát nem kell visszapublikálni. |
+| Wolt vásárlási csatorna (2026-11-30) | `git revert 4cd889c2bfd8a6e6cb5cc2fa0e39b20fc1e7bcb0` → `deploy-workers.yml` `worker: glux-garancia` (ref `master`). A bolt a `/index.html?embed=1` átirányítást követi, témát nem kell visszapublikálni. |
 
 **Smoke deploy előtt:** `npm run smoke`
 
