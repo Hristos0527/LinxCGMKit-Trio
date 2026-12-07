@@ -152,6 +152,7 @@ A kulcs helye lokálisan: `artifacts/admin-auth/ADMIN_DEV_AUTH_KEY.txt` (gitigno
 
 | Change | Merge | Deploy version | Rollback |
 |--------|-------|----------------|----------|
+| Állítható restock és refund (2026-12-07) | `a846265e` (PR #2922) | run [47825777017](https://github.com/Hristos0527/linx-presentation-site/actions/runs/47825777017) | `git revert a846265e1ad25a811343cb337b03f18ef7180d85` → `deploy-workers.yml` `worker: glux-metabox` (ref `master`). The button goes back to a fixed refund attempt that closes the case even when Shopify rejects it. Already-created Shopify refunds stay. |
 | Process panel uses Barry order_id (2026-11-20) | see agent log | deploy-workers.yml on master | `git revert <merge>` → `deploy-workers.yml` `worker: glux-metabox` (ref `master`). The panel goes back to the reception-date list and prints `barry_http_409` for a duplicate. Stored `barryParcelId` values stay in KV and are unused by the old code. |
 | Gmail via task-board binding (2026-11-09) | `1e37dbed` (PR #2482) | `0ea278ab-d459-4bef-b596-423a2b2fea72` (run 42637837416) | `git revert 1e37dbed` → `deploy-workers.yml` `worker: glux-metabox` (ref `master`). Removes `TASK_BOARD_SERVICE` binding; Gmail panel falls back to unconfigured / direct secrets. |
 | Visszáru case panel UI (2026-11-09) | `053df105` (PR #2477) | `2a90a13c-3599-4654-9e0d-d5b76673210a` (run 42634310490) | `git revert 053df105` → `deploy-workers.yml` `worker: glux-metabox` (ref `master`). |
